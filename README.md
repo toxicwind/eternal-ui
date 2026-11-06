@@ -75,7 +75,18 @@ const skin: Skin = {
 
 ```
 eternal-ui build <schema.ts> [--out <dir>]   generate XML from a schema
-eternal-ui help                               show usage
+eternal-ui audit <dir>                       report UX/UI scaffolding issues
+eternal-ui help                              show usage
+```
+
+`audit` quantifies the Zaxxon-era anti-patterns in a skin/helper dir —
+monolith files, condition-spaghetti, hardcoded pixels, bare `except:`, and
+module-level side effects. Run it before and after a refactor to prove the
+improvement:
+
+```bash
+eternal-ui audit /storage/.kodi/addons/skin.eternal
+# issues: 113 — hardcoded-pixels: 55, monolith: 51, condition-spaghetti: 7
 ```
 
 ## The fix it delivers
