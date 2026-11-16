@@ -1,5 +1,5 @@
 {
-  "name": "@estate/eternal-ui",
+  "name": "@Pens/eternal-ui",
   "version": "0.1.0",
   "type": "module",
   "description": "Generate the eternal Kodi skin XML from a declarative TS schema — typed components, themes, generative pipeline. Replaces the 143-file hand-edited monoliths.",

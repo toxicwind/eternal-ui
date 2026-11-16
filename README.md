@@ -11,7 +11,7 @@ The eternal skin (forked from FENtastic) is 143 hand-edited XML monoliths —
 > `Skin.HasSetting` conditions in `Home.xml`, 37 hardcoded pixel values, 14
 > silent `except:` blocks in the helper. Treating the skin as **data** (not
 > hand-edited XML) is the fix. See the full audit:
-> `pens/estate/docs/eternal-ui-scaffolding-audit.md`.
+> `pens/Pens/docs/eternal-ui-scaffolding-audit.md`.
 
 ## Quickstart
 
@@ -27,7 +27,7 @@ A **Skin** schema declares components + a theme. The generator resolves theme
 tokens and emits well-formed Kodi XML via `fast-xml-parser`.
 
 ```ts
-import type { Skin } from "@estate/eternal-ui";
+import type { Skin } from "@Pens/eternal-ui";
 
 const skin: Skin = {
   id: "skin.eternal",
@@ -108,5 +108,5 @@ eternal-ui audit /storage/.kodi/addons/skin.eternal
 
 ## License
 
-MIT. Built for the estate's flux pen; the eternal skin is GPL-2.0/CC-BY-SA-4.0
+MIT. Built for the Pens's flux pen; the eternal skin is GPL-2.0/CC-BY-SA-4.0
 upstream (Zaxxon709 / FENtastic) — the generated XML must respect that.

@@ -1,7 +1,7 @@
 /**
  * eternal-ui generator — turns a Skin schema into Kodi skin XML.
  *
- * Uses fast-xml-parser (fork candidate, already vendored in the estate) to
+ * Uses fast-xml-parser (fork candidate, already vendored in the Pens) to
  * emit well-formed XML. No hand-edited monoliths: a Skin schema produces
  * Variables.xml, Home.xml, Includes_*.xml deterministically.
  */
